@@ -1,4 +1,4 @@
----
+---. 
 title: Platen
 summary: A toolkit for interactive digital books.
 type: docs
